@@ -24,5 +24,7 @@ This Wiki will guide you through the things you can do with the contents in [doc
 
 For a Debian Image it will be --entrypoint="/bin/bash"
 
+The content in the [dockerfiles](https://github.com/sgeorge/dockerfiles) repository is free for everyone to modify and customize and use. In order to give people legal permission to use these contents in the freest way they are released in the [ISC Licence](https://en.m.wikipedia.org/wiki/ISC_license) terms
+
 ### Need for Copyright and Licence
 
