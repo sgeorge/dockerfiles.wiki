@@ -32,3 +32,5 @@ The content in the [dockerfiles](https://github.com/sgeorge/dockerfiles) reposit
 
 ### [[Need for Copyright and Licence]]
 
+### [[Images and customization information]]
+
