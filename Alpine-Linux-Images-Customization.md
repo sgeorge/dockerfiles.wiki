@@ -3,4 +3,4 @@ In order to incorporate the latest software with security fixes a script named [
 
 1. **[[Nginx Simple Webserver]]**
 2. **[[PHP 7 FPM]]**
-3. **[[MariaDB/MySQL]]**
+3. **[[MariaDB/MySQL Server]]**
